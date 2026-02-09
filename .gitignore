@@ -1,0 +1,5 @@
+# .gitignore 파일 내용 예시
+node_modules/
+.env
+dist/
+.DS_Store

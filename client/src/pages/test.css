@@ -1,0 +1,187 @@
+/* 전역 설정 */
+.page {
+    min-height: 100vh;
+    background: #f0f2f5;
+    font-family: 'Pretendard', -apple-system, sans-serif;
+    color: #1a1f36;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 네비게이션 바 */
+.navbar {
+    padding: 1.25rem 2.5rem;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.logo {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    color: #3b82f6;
+}
+
+.subtitle {
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* 메인 컨테이너 - 꽉 차게 수정 */
+.container {
+    flex: 1;
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    width: 100%;
+    max-width: 1600px;
+    /* 최대 너비 제한 해제 원할 시 제거 가능 */
+    margin: 0 auto;
+    box-sizing: border-box;
+    align-items: stretch;
+    /* 좌우 높이를 동일하게 맞춰 꽉 찬 느낌 부여 */
+}
+
+/* 좌측 섹션 */
+.left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    /* 내부 요소 넘침 방지 */
+}
+
+/* 우측 섹션 */
+.right {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* 카드 공통 스타일 - 너비 100% 강제 */
+.upload-card,
+.image-card,
+.question-section,
+.record-section,
+.feedback-section {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+/* 업로드 박스 */
+.upload-box {
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    background: #f8fafc;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.upload-box:hover {
+    border-color: #3b82f6;
+    background: #eff6ff;
+}
+
+.file-input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* 이미지 카드 */
+.image-card img {
+    width: 100%;
+    max-height: 65vh;
+    /* 화면 높이에 맞춰 최적화 */
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+}
+
+/* 텍스트 및 버튼 */
+.description,
+.feedback-content {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+button {
+    padding: 14px 28px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* 상태 메시지 */
+.status-msg {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 20px;
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+/* 반응형 모바일 처리 */
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        flex: none;
+    }
+}
+/* test.css 수정 */
+
+/* 기존 스타일 유지하면서... */
+
+/* 비디오가 꽉 차게 */
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 왼쪽/오른쪽 레이아웃 보정 */
+.container {
+    max-width: 1400px;
+    /* 넓게 보기 */
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column !important;
+    }
+}
